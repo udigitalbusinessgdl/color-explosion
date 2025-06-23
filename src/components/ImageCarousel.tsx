@@ -5,33 +5,36 @@ import { ChevronLeft, ChevronRight } from 'lucide-react';
 const ImageCarousel = () => {
   const images = [
     {
-      src: '/lovable-uploads/f257eb19-c168-4942-a963-15112b26addf.png',
-      alt: 'Productos de pintura automotriz y herramientas',
+      src: '/lovable-uploads/6d59323b-609c-4e68-95a2-227071b72489.png',
+      alt: 'Productos automotrices - Pintura y herramientas de detallado',
       title: 'Productos Premium'
     },
     {
-      src: '/lovable-uploads/ce78a628-e677-463a-a856-d56bb67009f5.png',
-      alt: 'Selección de colores para pintura automotriz',
+      src: '/lovable-uploads/42cdab33-b241-44f0-b458-85fa4af99e14.png',
+      alt: 'Igualación de colores automotrices profesional',
       title: 'Igualación Perfecta de Colores'
     },
     {
-      src: '/lovable-uploads/9a65ca75-76f7-48c9-bb66-35293ef96d40.png',
-      alt: 'Pintura base AXALTA Basecoat',
+      src: '/lovable-uploads/83fa86be-6d04-490d-8701-76f15fb187ad.png',
+      alt: 'Pintura AXALTA Basecoat para automóviles',
       title: 'Distribuidores Oficiales AXALTA'
     }
   ];
 
   const [currentIndex, setCurrentIndex] = useState(0);
+  const [isPaused, setIsPaused] = useState(false);
 
   useEffect(() => {
-    const timer = setInterval(() => {
-      setCurrentIndex((prevIndex) => 
-        prevIndex === images.length - 1 ? 0 : prevIndex + 1
-      );
-    }, 5000);
+    if (!isPaused) {
+      const timer = setInterval(() => {
+        setCurrentIndex((prevIndex) => 
+          prevIndex === images.length - 1 ? 0 : prevIndex + 1
+        );
+      }, 5000);
 
-    return () => clearInterval(timer);
-  }, [images.length]);
+      return () => clearInterval(timer);
+    }
+  }, [images.length, isPaused]);
 
   const goToPrevious = () => {
     setCurrentIndex(currentIndex === 0 ? images.length - 1 : currentIndex - 1);
@@ -42,7 +45,11 @@ const ImageCarousel = () => {
   };
 
   return (
-    <div className="relative w-full h-[500px] lg:h-[600px] overflow-hidden rounded-xl shadow-lg">
+    <div 
+      className="relative w-full h-[500px] lg:h-[600px] overflow-hidden rounded-xl shadow-lg"
+      onMouseEnter={() => setIsPaused(true)}
+      onMouseLeave={() => setIsPaused(false)}
+    >
       {images.map((image, index) => (
         <div
           key={index}
@@ -55,7 +62,7 @@ const ImageCarousel = () => {
             alt={image.alt}
             className="w-full h-full object-cover"
           />
-          <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent" />
+          <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent" />
           <div className="absolute bottom-6 left-6 text-white">
             <h3 className="text-xl lg:text-2xl font-semibold mb-1">{image.title}</h3>
             <p className="text-sm lg:text-base opacity-90">{image.alt}</p>

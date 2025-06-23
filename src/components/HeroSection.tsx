@@ -12,12 +12,12 @@ const HeroSection = () => {
             <div className="space-y-3">
               <h1 className="text-4xl lg:text-6xl font-bold text-gray-900 leading-tight">
                 <span className="explosion-gradient bg-clip-text text-transparent">
-                  Color
+                  Distribuidores
                 </span>{' '}
-                <span className="text-gray-900">Explosion</span>
+                <span className="text-gray-900">AXALTA • 3M</span>
               </h1>
               <h2 className="text-xl lg:text-2xl text-gray-600 font-medium">
-                Distribuidores Oficiales AXALTA y 3M
+                para pintura automotriz
               </h2>
             </div>
             
@@ -27,10 +27,10 @@ const HeroSection = () => {
             </p>
 
             <div className="flex flex-col sm:flex-row gap-3">
-              <button className="btn-explosion-primary text-sm">
+              <button className="btn-explosion-primary text-sm hover:scale-105 transition-transform duration-300">
                 Ver Productos
               </button>
-              <button className="px-6 py-3 rounded-lg font-medium text-gray-700 border border-gray-300 hover:border-gray-400 transition-all duration-300">
+              <button className="px-6 py-3 rounded-lg font-medium text-gray-700 border border-gray-300 hover:border-gray-400 hover:scale-105 transition-all duration-300">
                 Contactar
               </button>
             </div>
@@ -50,7 +50,7 @@ const HeroSection = () => {
               </div>
               <div className="text-center">
                 <div className="text-2xl lg:text-3xl font-bold explosion-gradient bg-clip-text text-transparent">
-                  2
+                  3
                 </div>
                 <div className="text-sm text-gray-500">Marcas</div>
               </div>

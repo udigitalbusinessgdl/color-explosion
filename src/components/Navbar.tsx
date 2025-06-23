@@ -7,8 +7,10 @@ const Navbar = () => {
 
   const menuItems = [
     { name: 'Inicio', href: '#home' },
-    { name: 'Servicios', href: '#services' },
     { name: 'Productos', href: '#products' },
+    { name: 'Servicios', href: '#services' },
+    { name: 'Testimonios', href: '#testimonials' },
+    { name: 'FAQ', href: '#faq' },
     { name: 'Contacto', href: '#contact' }
   ];
 
@@ -25,7 +27,7 @@ const Navbar = () => {
 
           {/* Desktop menu */}
           <div className="hidden md:block">
-            <div className="ml-10 flex items-baseline space-x-8">
+            <div className="ml-10 flex items-baseline space-x-6">
               {menuItems.map((item) => (
                 <a
                   key={item.name}
@@ -40,7 +42,7 @@ const Navbar = () => {
 
           {/* CTA Button */}
           <div className="hidden md:block">
-            <button className="px-4 py-2 text-sm font-medium text-white bg-orange-500 rounded-lg hover:bg-orange-600 transition-colors duration-300">
+            <button className="px-4 py-2 text-sm font-medium text-white bg-orange-500 rounded-lg hover:bg-orange-600 hover:scale-105 transition-all duration-300">
               Cotizar
             </button>
           </div>
