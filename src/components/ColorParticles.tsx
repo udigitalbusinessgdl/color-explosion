@@ -14,7 +14,7 @@ const ColorParticles = () => {
     canvas.width = window.innerWidth;
     canvas.height = window.innerHeight;
 
-    const colors = ['#f0a20e', '#fb1717', '#d8be1f', '#ea1b1b', '#d8d12d'];
+    const colors = ['#f0a20e', '#fb1717', '#d8be1f'];
     
     class Particle {
       x: number;
@@ -28,11 +28,11 @@ const ColorParticles = () => {
       constructor() {
         this.x = Math.random() * canvas.width;
         this.y = Math.random() * canvas.height;
-        this.size = Math.random() * 6 + 2;
+        this.size = Math.random() * 4 + 1;
         this.color = colors[Math.floor(Math.random() * colors.length)];
-        this.speedX = (Math.random() - 0.5) * 2;
-        this.speedY = (Math.random() - 0.5) * 2;
-        this.opacity = Math.random() * 0.5 + 0.2;
+        this.speedX = (Math.random() - 0.5) * 1;
+        this.speedY = (Math.random() - 0.5) * 1;
+        this.opacity = Math.random() * 0.3 + 0.1;
       }
 
       update() {
@@ -57,7 +57,7 @@ const ColorParticles = () => {
     }
 
     const particles: Particle[] = [];
-    for (let i = 0; i < 50; i++) {
+    for (let i = 0; i < 25; i++) {
       particles.push(new Particle());
     }
 
@@ -90,7 +90,7 @@ const ColorParticles = () => {
     <canvas
       ref={canvasRef}
       className="fixed inset-0 pointer-events-none z-0"
-      style={{ opacity: 0.6 }}
+      style={{ opacity: 0.4 }}
     />
   );
 };

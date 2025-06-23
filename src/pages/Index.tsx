@@ -5,6 +5,7 @@ import Navbar from '../components/Navbar';
 import HeroSection from '../components/HeroSection';
 import ServicesSection from '../components/ServicesSection';
 import ProductsSection from '../components/ProductsSection';
+import PartnersSection from '../components/PartnersSection';
 import Footer from '../components/Footer';
 
 const Index = () => {
@@ -16,6 +17,7 @@ const Index = () => {
         <HeroSection />
         <ServicesSection />
         <ProductsSection />
+        <PartnersSection />
       </main>
       <Footer />
     </div>
