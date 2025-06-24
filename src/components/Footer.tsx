@@ -1,6 +1,6 @@
 
 import React from 'react';
-import { Phone, Mail, MapPin, Clock } from 'lucide-react';
+import { Phone, Mail, MapPin, Clock, Facebook } from 'lucide-react';
 
 const Footer = () => {
   const whatsappNumber = "3333049075";
@@ -47,6 +47,17 @@ const Footer = () => {
               <div className="flex items-center space-x-3">
                 <Clock className="w-4 h-4 text-orange-400" />
                 <span>Lun - Vie: 8:00 - 18:00</span>
+              </div>
+              <div className="flex items-center space-x-3">
+                <Facebook className="w-4 h-4 text-orange-400" />
+                <a 
+                  href="https://www.facebook.com/axaltapinturaautomotriz"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-orange-400 transition-colors"
+                >
+                  Facebook
+                </a>
               </div>
             </div>
           </div>

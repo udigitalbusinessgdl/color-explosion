@@ -40,8 +40,8 @@ const FAQSection = () => {
     <section className="py-16 lg:py-20 bg-white">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12">
-          <h2 className="text-3xl lg:text-4xl font-bold text-gray-900 mb-4">
-            Preguntas <span className="explosion-gradient bg-clip-text text-transparent">Frecuentes</span>
+          <h2 className="text-3xl lg:text-4xl font-bold text-black mb-4">
+            Preguntas Frecuentes
           </h2>
           <p className="text-lg text-gray-600">
             Resolvemos tus dudas más comunes

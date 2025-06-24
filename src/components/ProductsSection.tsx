@@ -30,8 +30,8 @@ const ProductsSection = () => {
     <section id="products" className="py-16 lg:py-20 bg-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12 lg:mb-16">
-          <h2 className="text-3xl lg:text-4xl font-bold text-gray-900 mb-4">
-            <span className="explosion-gradient bg-clip-text text-transparent">Productos</span> Destacados
+          <h2 className="text-3xl lg:text-4xl font-bold text-black mb-4">
+            Productos Destacados
           </h2>
           <p className="text-lg text-gray-600 max-w-2xl mx-auto">
             Lo mejor de AXALTA y 3M para el sector automotriz
@@ -68,13 +68,9 @@ const ProductsSection = () => {
                   {product.name}
                 </h3>
                 
-                <p className="text-sm text-gray-600 mb-4 leading-relaxed">
+                <p className="text-sm text-gray-600 leading-relaxed">
                   {product.description}
                 </p>
-                
-                <button className="w-full py-2 px-4 text-sm font-medium text-white bg-red-500 rounded-lg hover:bg-red-600 hover:scale-105 transition-all duration-300">
-                  Ver más
-                </button>
               </div>
             </div>
           ))}

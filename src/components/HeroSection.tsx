@@ -1,5 +1,6 @@
 
 import React from 'react';
+import { MessageCircle } from 'lucide-react';
 import ImageCarousel from './ImageCarousel';
 
 const HeroSection = () => {
@@ -13,12 +14,19 @@ const HeroSection = () => {
           {/* Content */}
           <div className="space-y-6 lg:space-y-8">
             <div className="space-y-3">
-              <h1 className="text-4xl lg:text-6xl font-bold text-gray-900 leading-tight">
-                <span className="text-black">
-                  Distribuidores
-                </span>{' '}
-                <span className="text-gray-900">Color Explosion</span>
-              </h1>
+              <div className="flex items-center space-x-3 mb-4">
+                <img 
+                  src="/lovable-uploads/666a804d-853c-49a4-b55f-1248cf5076b6.png" 
+                  alt="Color Explosion Logo" 
+                  className="w-12 h-8 object-contain"
+                />
+                <h1 className="text-4xl lg:text-6xl font-bold text-gray-900 leading-tight">
+                  <span className="text-black">
+                    Distribuidores
+                  </span>{' '}
+                  <span className="text-gray-900">Color Explosion</span>
+                </h1>
+              </div>
               <h2 className="text-xl lg:text-2xl text-gray-600 font-medium">
                 para pintura automotriz
               </h2>
@@ -45,14 +53,14 @@ const HeroSection = () => {
 
             {/* Phone number with WhatsApp */}
             <div className="flex items-center space-x-2">
-              <span className="text-gray-600">Llámanos:</span>
               <a 
                 href={whatsappUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-orange-500 font-semibold hover:text-orange-600 transition-colors"
+                className="flex items-center space-x-2 text-orange-500 font-semibold hover:text-orange-600 transition-colors"
               >
-                {whatsappNumber}
+                <MessageCircle className="w-5 h-5" />
+                <span>{whatsappNumber}</span>
               </a>
             </div>
 
@@ -61,19 +69,19 @@ const HeroSection = () => {
                 <div className="text-2xl lg:text-3xl font-bold text-black">
                   500+
                 </div>
-                <div className="text-sm text-gray-500">Clientes</div>
+                <div className="text-sm text-gray-600">Clientes</div>
               </div>
               <div className="text-center">
                 <div className="text-2xl lg:text-3xl font-bold text-black">
                   15+
                 </div>
-                <div className="text-sm text-gray-500">Años</div>
+                <div className="text-sm text-gray-600">Años</div>
               </div>
               <div className="text-center">
                 <div className="text-2xl lg:text-3xl font-bold text-black">
                   3
                 </div>
-                <div className="text-sm text-gray-500">Marcas</div>
+                <div className="text-sm text-gray-600">Marcas</div>
               </div>
             </div>
           </div>
