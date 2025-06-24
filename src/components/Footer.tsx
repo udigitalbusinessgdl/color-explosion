@@ -3,13 +3,16 @@ import React from 'react';
 import { Phone, Mail, MapPin, Clock } from 'lucide-react';
 
 const Footer = () => {
+  const whatsappNumber = "3333049075";
+  const whatsappUrl = `https://wa.me/52${whatsappNumber}`;
+
   return (
     <footer id="contact" className="bg-gray-900 text-white py-12 lg:py-16">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
           {/* Company Info */}
           <div className="space-y-4">
-            <h3 className="text-xl font-bold explosion-gradient bg-clip-text text-transparent">
+            <h3 className="text-xl font-bold text-white">
               Color Explosion
             </h3>
             <p className="text-gray-300 text-sm leading-relaxed">
@@ -24,7 +27,14 @@ const Footer = () => {
             <div className="space-y-3 text-sm text-gray-300">
               <div className="flex items-center space-x-3">
                 <Phone className="w-4 h-4 text-orange-400" />
-                <span>+1 (555) 123-4567</span>
+                <a 
+                  href={whatsappUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-orange-400 transition-colors"
+                >
+                  {whatsappNumber}
+                </a>
               </div>
               <div className="flex items-center space-x-3">
                 <Mail className="w-4 h-4 text-orange-400" />
@@ -32,24 +42,13 @@ const Footer = () => {
               </div>
               <div className="flex items-center space-x-3">
                 <MapPin className="w-4 h-4 text-orange-400" />
-                <span>Dirección del Distribuidor</span>
+                <span>Av. 5 de Febrero 1085, Zapopan, Jalisco</span>
               </div>
               <div className="flex items-center space-x-3">
                 <Clock className="w-4 h-4 text-orange-400" />
                 <span>Lun - Vie: 8:00 - 18:00</span>
               </div>
             </div>
-          </div>
-
-          {/* Products */}
-          <div className="space-y-4">
-            <h4 className="text-lg font-semibold text-orange-400">Productos</h4>
-            <ul className="space-y-2 text-sm text-gray-300">
-              <li><a href="#" className="hover:text-orange-400 transition-colors">AXALTA Basecoat</a></li>
-              <li><a href="#" className="hover:text-orange-400 transition-colors">AXALTA Clearcoat</a></li>
-              <li><a href="#" className="hover:text-orange-400 transition-colors">3M Perfect-It</a></li>
-              <li><a href="#" className="hover:text-orange-400 transition-colors">3M Scotch-Brite</a></li>
-            </ul>
           </div>
 
           {/* Partners */}

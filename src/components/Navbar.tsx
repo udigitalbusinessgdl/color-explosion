@@ -4,6 +4,8 @@ import { Menu, X } from 'lucide-react';
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
+  const whatsappNumber = "3333049075";
+  const whatsappUrl = `https://wa.me/52${whatsappNumber}`;
 
   const menuItems = [
     { name: 'Inicio', href: '#home' },
@@ -20,7 +22,7 @@ const Navbar = () => {
         <div className="flex justify-between items-center h-16">
           {/* Logo */}
           <div className="flex-shrink-0">
-            <h1 className="text-xl font-bold explosion-gradient bg-clip-text text-transparent">
+            <h1 className="text-xl font-bold text-black">
               Color Explosion
             </h1>
           </div>
@@ -42,9 +44,14 @@ const Navbar = () => {
 
           {/* CTA Button */}
           <div className="hidden md:block">
-            <button className="px-4 py-2 text-sm font-medium text-white bg-orange-500 rounded-lg hover:bg-orange-600 hover:scale-105 transition-all duration-300">
-              Cotizar
-            </button>
+            <a
+              href={whatsappUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="px-4 py-2 text-sm font-medium text-white bg-orange-500 rounded-lg hover:bg-orange-600 hover:scale-105 transition-all duration-300"
+            >
+              Contáctanos
+            </a>
           </div>
 
           {/* Mobile menu button */}
@@ -73,9 +80,14 @@ const Navbar = () => {
                 {item.name}
               </a>
             ))}
-            <button className="w-full mt-4 px-4 py-2 text-sm font-medium text-white bg-orange-500 rounded-lg hover:bg-orange-600 transition-colors duration-300">
-              Cotizar
-            </button>
+            <a
+              href={whatsappUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="w-full mt-4 px-4 py-2 text-sm font-medium text-white bg-orange-500 rounded-lg hover:bg-orange-600 transition-colors duration-300 block text-center"
+            >
+              Contáctanos
+            </a>
           </div>
         </div>
       )}
