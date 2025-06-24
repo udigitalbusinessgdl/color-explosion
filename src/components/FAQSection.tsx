@@ -28,7 +28,7 @@ const FAQSection = () => {
     },
     {
       question: "¿Manejan precios especiales para talleres?",
-      answer: "Sí, tenemos precios preferenciales para talleres registrados y compradores frecuentes. Contactanos para conocer nuestro programa de descuentos por volumen."
+      answer: "Sí, tenemos precios preferenciales para talleres registrados y compradores frecuentes. Contáctenos para conocer nuestro programa de descuentos por volumen."
     }
   ];
 
