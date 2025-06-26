@@ -1,6 +1,10 @@
 
 import React from 'react';
 
+import sampleVideo from "/videos/store_video.mp4";
+
+
+
 const WhyUsSection = () => {
   return (
     <section className="py-16 lg:py-20 bg-gray-50">
@@ -16,6 +20,21 @@ const WhyUsSection = () => {
             Con años de experiencia en el sector automotriz, Color Explosión puede diferenciarse por su profundo conocimiento del mercado, su atención personalizada y su capacidad para adaptarse a las necesidades cambiantes de sus clientes y del sector en general.
           </p>
         </div>
+        <div className="px-10 img-cont">
+                {/* <video data-aos="zoom-in" width="500" height="340" controls style="border-radius:15px;">
+                    <source src="/videos/store_video.mp4" type="video/mp4" />
+                    Your browser does not support the video tag.
+                </video>  */}
+
+                  <video
+                    src={sampleVideo}
+                    autoPlay
+                    muted
+                    loop
+                    controls
+                    className="w-full h-auto mt-5"
+                  />
+            </div>
       </div>
     </section>
   );
