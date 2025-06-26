@@ -13,7 +13,7 @@ const WhyUsSection = () => {
         
         <div className="text-center">
           <p className="text-lg text-gray-600 leading-relaxed">
-            Con años de experiencia en el sector automotriz, Color Explosion puede diferenciarse por su profundo conocimiento del mercado, su atención personalizada y su capacidad para adaptarse a las necesidades cambiantes de sus clientes y del sector en general.
+            Con años de experiencia en el sector automotriz, Color Explosión puede diferenciarse por su profundo conocimiento del mercado, su atención personalizada y su capacidad para adaptarse a las necesidades cambiantes de sus clientes y del sector en general.
           </p>
         </div>
       </div>

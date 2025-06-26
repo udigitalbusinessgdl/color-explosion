@@ -17,14 +17,14 @@ const HeroSection = () => {
               <div className="flex items-center space-x-3 mb-4">
                 <img 
                   src="/lovable-uploads/666a804d-853c-49a4-b55f-1248cf5076b6.png" 
-                  alt="Color Explosion Logo" 
+                  alt="Color Explosión Logo" 
                   className="w-12 h-8 object-contain"
                 />
                 <h1 className="text-4xl lg:text-6xl font-bold text-gray-900 leading-tight">
                   <span className="text-black">
                     Distribuidores
                   </span>{' '}
-                  <span className="text-gray-900">Color Explosion</span>
+                  <span className="text-gray-900">Color Explosión</span>
                 </h1>
               </div>
               <h2 className="text-xl lg:text-2xl text-gray-600 font-medium">

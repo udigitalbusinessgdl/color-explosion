@@ -23,7 +23,7 @@ const Navbar = () => {
           {/* Logo */}
           <div className="flex-shrink-0">
             <h1 className="text-xl font-bold text-black">
-              Color Explosion
+              Color Explosión
             </h1>
           </div>
 

@@ -13,7 +13,7 @@ const Footer = () => {
           {/* Company Info */}
           <div className="space-y-4">
             <h3 className="text-xl font-bold text-white">
-              Color Explosion
+              Color Explosión
             </h3>
             <p className="text-gray-300 text-sm leading-relaxed">
               Distribuidores oficiales AXALTA y 3M. Más de 15 años proporcionando 
@@ -83,7 +83,7 @@ const Footer = () => {
         </div>
 
         <div className="border-t border-gray-700 mt-8 pt-8 text-center text-sm text-gray-400">
-          <p>&copy; 2024 Color Explosion. Todos los derechos reservados.</p>
+          <p>&copy; 2024 Color Explosión. Todos los derechos reservados.</p>
         </div>
       </div>
     </footer>

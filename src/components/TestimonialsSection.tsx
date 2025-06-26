@@ -4,7 +4,7 @@ import React from 'react';
 const TestimonialsSection = () => {
   const testimonials = [
     {
-      text: "Color Explosion siempre tiene los productos AXALTA que necesitamos. Su servicio es excepcional y la calidad incomparable.",
+      text: "Color Explosión siempre tiene los productos AXALTA que necesitamos. Su servicio es excepcional y la calidad incomparable.",
       author: "Taller Premium Auto",
       role: "Cliente desde 2018"
     },
