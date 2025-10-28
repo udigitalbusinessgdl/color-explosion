@@ -5,6 +5,8 @@ import { Phone, Mail, MapPin, Clock, Facebook } from 'lucide-react';
 const Footer = () => {
   const whatsappNumber = "3333049075";
   const whatsappUrl = `https://wa.me/52${whatsappNumber}`;
+  const address = "Av. 5 de Febrero 1085, Zapopan, Jalisco";
+  const googleMapsUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(address)}`;
 
   return (
     <footer id="contact" className="bg-gray-900 text-white py-12 lg:py-16">
@@ -44,6 +46,14 @@ const Footer = () => {
                 <MapPin className="w-4 h-4 text-orange-400" />
                 <a href="https://www.google.com/maps?q=Av.+5+de+Febrero+1085,+Zapopan,+Jalisco" target="_blank">
                   <span>Av. 5 de Febrero 1085, Guadalajara, Jalisco</span>
+                </a>
+                <a
+                  href={googleMapsUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-orange-400 transition-colors cursor-pointer"
+                >
+                  {address}
                 </a>
               </div>
               <div className="flex items-center space-x-3">
