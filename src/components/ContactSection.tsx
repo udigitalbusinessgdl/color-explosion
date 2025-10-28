@@ -31,9 +31,6 @@ const ContactSection = () => {
                   <MapPin className="w-5 h-5 text-orange-500 mt-1 flex-shrink-0" />
                   <div>
                     <div className="font-medium text-gray-900">Dirección</div>
-                    <a href="https://www.google.com/maps?q=Av.+5+de+Febrero+1085,+Zapopan,+Jalisco" target="_blank">
-                      <div className="text-gray-600">Av. 5 de Febrero 1085, Guadalajara, Jalisco</div>
-                    </a>
                     <a
                       href={googleMapsUrl}
                       target="_blank"
