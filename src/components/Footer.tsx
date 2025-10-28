@@ -42,7 +42,9 @@ const Footer = () => {
               </div>
               <div className="flex items-center space-x-3">
                 <MapPin className="w-4 h-4 text-orange-400" />
-                <span>Av. 5 de Febrero 1085, Zapopan, Jalisco</span>
+                <a href="https://www.google.com/maps?q=Av.+5+de+Febrero+1085,+Zapopan,+Jalisco" target="_blank">
+                  <span>Av. 5 de Febrero 1085, Guadalajara, Jalisco</span>
+                </a>
               </div>
               <div className="flex items-center space-x-3">
                 <Clock className="w-4 h-4 text-orange-400" />

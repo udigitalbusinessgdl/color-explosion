@@ -29,7 +29,9 @@ const ContactSection = () => {
                   <MapPin className="w-5 h-5 text-orange-500 mt-1 flex-shrink-0" />
                   <div>
                     <div className="font-medium text-gray-900">Dirección</div>
-                    <div className="text-gray-600">Av. 5 de Febrero 1085, Zapopan, Jalisco</div>
+                    <a href="https://www.google.com/maps?q=Av.+5+de+Febrero+1085,+Zapopan,+Jalisco" target="_blank">
+                      <div className="text-gray-600">Av. 5 de Febrero 1085, Guadalajara, Jalisco</div>
+                    </a>
                   </div>
                 </div>
 
@@ -86,7 +88,7 @@ const ContactSection = () => {
               <h3 className="text-xl font-semibold text-gray-900 mb-4">Nuestra ubicación</h3>
               <div className="aspect-video bg-gray-200 rounded-lg flex items-center justify-center">
                 <iframe
-                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3732.5397!2d-103.3897!3d20.6597!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8428ae5fa62e5a3b%3A0x5c78d3c1a2c3b4c5!2sAv.%205%20de%20Febrero%201085%2C%20Zapopan%2C%20Jal.!5e0!3m2!1ses!2smx!4v1234567890"
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3732.5397!2d-103.3897!3d20.6597!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8428ae5fa62e5a3b%3A0x5c78d3c1a2c3b4c5!2sAv.%205%20de%20Febrero%201085%2C%20Guadalajara%2C%20Jal.!5e0!3m2!1ses!2smx!4v1234567890"
                   width="100%"
                   height="100%"
                   style={{ border: 0 }}
